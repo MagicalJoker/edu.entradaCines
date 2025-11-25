@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Compra de Entradas</title>
+</head>
+<body>
+
+<h2>Formulario de compra Cine Yelmo</h2>
+
+<form id="formEntradas">
+    <label>Cantidad de entradas:</label>
+    <input type="number" id="cantidad" min="1" required>
+    
+    <br>
+    <br>
+
+    <label>Fecha de función:</label>
+    <input type="date" id="fecha" required><br><br>
+
+    <button type="button" onclick="calcular()">Calcular total</button>
+</form>
+
+<h3 id="resultado"></h3>
+
+<script src="script.js"></script>
+</body>
+</html>
